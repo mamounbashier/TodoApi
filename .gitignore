@@ -1,0 +1,28 @@
+# Compiled files
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+# Rider/VSCode
+.idea/
+.vscode/
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+# Build results
+*.dll
+*.exe
+*.app
+*.appx
+*.pdb
+*.db
+*.cache
+# Logs
+*.log
